@@ -25,7 +25,6 @@ mainClassName = 'hypr.PlatformKt'
 defaultTasks 'run'
 
 repositories {
-    jcenter()
     mavenCentral()
 }
 
@@ -34,7 +33,7 @@ dependencies {
     // The production code uses the SLF4J logging API at compile time
     compile 'org.slf4j:slf4j-simple:1.7.22'
     compile "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
-    compile 'com.sparkjava:spark-core:2.6.0'
+    compile 'com.sparkjava:spark-core:2.9.4'
     compile 'com.sparkjava:spark-template-velocity:2.5.5'
 	compile "com.google.code.gson:gson:$gson_version"
 	compile "org.ektorp:org.ektorp:1.4.4"
@@ -43,7 +42,6 @@ dependencies {
 
     testCompile 'io.kotlintest:kotlintest:2.0.3'
     testCompile "com.nhaarman:mockito-kotlin:1.1.0"
-    testCompile "net.sourceforge.htmlunit:htmlunit:2.25"
 }
 
 jar {
