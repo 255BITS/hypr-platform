@@ -52,7 +52,11 @@ class Platform(val port: Int = 8080) {
         get() = VelocityTemplateEngine()
 
     fun start() {
-        val httpClient:HttpClient = StdHttpClient.Builder().url("http://localhost:5984").build()
+        val clientBuilder = StdHttpClient.Builder()
+            .url(System.getenv("COUCHDB_URL") ?: "http://localhost:5984")
+        System.getenv("COUCHDB_USER")?.let { clientBuilder.username(it) }
+        System.getenv("COUCHDB_PASSWORD")?.let { clientBuilder.password(it) }
+        val httpClient: HttpClient = clientBuilder.build()
 
         val dbInstance:CouchDbInstance  = StdCouchDbInstance(httpClient)
         val db:CouchDbConnector = StdCouchDbConnector("generators", dbInstance)
