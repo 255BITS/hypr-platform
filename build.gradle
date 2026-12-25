@@ -44,7 +44,7 @@ dependencies {
     // Spark, Ektorp and Velocity have no newer releases and ask for old versions
     // of these libraries, so pick the latest compatible ones here.
     implementation platform('org.eclipse.jetty:jetty-bom:9.4.58.v20250814')
-    implementation platform('com.fasterxml.jackson:jackson-bom:2.23.0')
+    implementation platform('com.fasterxml.jackson:jackson-bom:2.23.1')
     constraints {
         implementation 'org.slf4j:jcl-over-slf4j:2.0.20'
         implementation 'org.apache.httpcomponents:httpclient:4.5.14'
