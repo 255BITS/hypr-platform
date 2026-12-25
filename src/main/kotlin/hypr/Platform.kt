@@ -21,19 +21,19 @@ val logger: Logger = LoggerFactory.getLogger("main")
 
 @JsonIgnoreProperties("id", "revision")
 data class GeneratorEvent(
-  @JsonProperty("name") var name: String?, 
-  @JsonProperty("type" ) var type: String?,
-  @JsonProperty("_id") var id:String? = UUID.randomUUID().toString(),
-  @JsonProperty("_rev") var revision: String? = null,
-  @JsonProperty("viewer_operation" ) var viewer_operation: String? = "FaceViewer",
-  @JsonProperty("input_width" ) var input_width: Int? = 128,
-  @JsonProperty("input_height" ) var input_height: Int? = 128,
-  @JsonProperty("input_channels" ) var input_channels: Int? = 3,
-  @JsonProperty("input_type" ) var input_type: String? = "image",
-  @JsonProperty("output_type" ) var output_type: String? = "image",
-  @JsonProperty("output_width" ) var output_width: Int? = 128,
-  @JsonProperty("output_height" ) var output_height: Int? = 128,
-  @JsonProperty("output_channels" ) var output_channels: Int? = 3
+  @param:JsonProperty("name") var name: String?, 
+  @param:JsonProperty("type" ) var type: String?,
+  @param:JsonProperty("_id") var id:String? = UUID.randomUUID().toString(),
+  @param:JsonProperty("_rev") var revision: String? = null,
+  @param:JsonProperty("viewer_operation" ) var viewer_operation: String? = "FaceViewer",
+  @param:JsonProperty("input_width" ) var input_width: Int? = 128,
+  @param:JsonProperty("input_height" ) var input_height: Int? = 128,
+  @param:JsonProperty("input_channels" ) var input_channels: Int? = 3,
+  @param:JsonProperty("input_type" ) var input_type: String? = "image",
+  @param:JsonProperty("output_type" ) var output_type: String? = "image",
+  @param:JsonProperty("output_width" ) var output_width: Int? = 128,
+  @param:JsonProperty("output_height" ) var output_height: Int? = 128,
+  @param:JsonProperty("output_channels" ) var output_channels: Int? = 3
 ) 
 
 
