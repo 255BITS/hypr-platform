@@ -21,7 +21,7 @@ val logger: Logger = LoggerFactory.getLogger("main")
 
 @JsonIgnoreProperties("id", "revision")
 data class GeneratorEvent(
-  @param:JsonProperty("name") var name: String?, 
+  @param:JsonProperty("name") var name: String?,
   @param:JsonProperty("type" ) var type: String?,
   @param:JsonProperty("_id") var id:String? = UUID.randomUUID().toString(),
   @param:JsonProperty("_rev") var revision: String? = null,
