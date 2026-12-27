@@ -1,4 +1,4 @@
-FROM eclipse-temurin:8-jre-jammy
+FROM eclipse-temurin:25-jre-noble
 
 COPY build/libs/hypr.jar hypr.jar
 
